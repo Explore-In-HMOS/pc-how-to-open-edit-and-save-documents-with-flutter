@@ -1,0 +1,13 @@
+{
+  "modelVersion": "5.1.0",
+  "name": "how_to_open_edit_and_save_documents_with_flutter",
+  "version": "1.0.0",
+  "description": "Please describe the basic information.",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {},
+  "devDependencies": {
+    "@ohos/hypium": "1.0.6"
+  }
+}
